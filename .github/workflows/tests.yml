@@ -24,3 +24,4 @@ jobs:
       - name: Unit tests
         run: |
           deno task test
+          deno publish --dry-run --allow-dirty
